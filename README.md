@@ -21,15 +21,13 @@ I build web backends, REST APIs and full-stack apps with PHP and Laravel. I have
 | DevOps | Linux, Nginx, Apache, Docker, Git and GitHub, auto-deployment from GitHub |
 | Quality | Functional and regression testing, Postman, Agile and Scrum |
 
-## Project on GitHub
+## Projects on GitHub
 
-**[Velina-Beauty](https://github.com/monajehad/Velina-Beauty)** is a catalogue and admin panel for a beauty and accessories store, built with Laravel 10.
-- Public catalogue with categories, barcode cards and WhatsApp checkout
-- Admin panel with login, product management (with manual barcode entry) and category management
-- Order records and order PDF
-- Interface languages: Arabic, English and Farsi
-
-Earlier Laravel work: [laravel8_datatable](https://github.com/monajehad/laravel8_datatable) and [metronic6_laravel8](https://github.com/monajehad/metronic6_laravel8).
+- **[Velina-Beauty](https://github.com/monajehad/Velina-Beauty):** online store for beauty accessories and beauty devices (Laravel 10). Public catalogue with barcode cards, WhatsApp checkout, and an admin panel for products, categories and orders. Arabic, English and Farsi.
+- **[kanakfyhaa](https://github.com/monajehad/kanakfyhaa):** online clothing store (Laravel 12). The clothes of each country come with the story of that country: information, a video and photos. Stripe payments and an admin panel.
+- **[advan](https://github.com/monajehad/advan):** management system and REST API for a company that distributes medicines (Laravel 9). Field sales, client visits, samples and tenders.
+- **[xWinerX](https://github.com/monajehad/xWinerX):** lottery-style platform where users can win prizes (Laravel 10). Modular code, subscriptions and online payments.
+- **[store](https://github.com/monajehad/store):** e-commerce application with Stripe payments, admin dashboard and REST API (Laravel 9).
 
 ## Education
 
